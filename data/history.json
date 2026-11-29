@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "id": "6833274666",
+      "name": "Starry Garden",
+      "artist": "水樹奈々",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/d1/a3/20d1a3ea-d843-5c67-a226-c6ffea52402f/NOPA-9401.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/starry-garden/6833274661?i=6833274666&uo=2",
+      "releaseDate": "2026-11-26T04:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-11-29T05:40:48.692Z",
+      "insight": {
+        "歌手簡介": "水樹奈々 是這次登上 iTunes 日本單曲榜的藝人，以《Starry Garden》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Starry Garden》於 2026/11/26 發行，屬於 J-Pop 曲風，是 水樹奈々 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6832659530",
+      "name": "反照は背理",
+      "artist": "millsage",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/4e/8d/d54e8d11-6ebb-eec7-87f5-0a8ea73a6ca4/823375584759_Cover.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E5%8F%8D%E7%85%A7%E3%81%AF%E8%83%8C%E7%90%86/6832659528?i=6832659530&uo=2",
+      "genre": "アニメ",
+      "recommendedAt": "2026-11-29T05:40:48.692Z",
+      "insight": {
+        "歌手簡介": "millsage 是這次登上 iTunes 日本單曲榜的藝人，以《反照は背理》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《反照は背理》屬於 アニメ 曲風，是 millsage 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6826973477",
+      "name": "ちっちゃな無敵",
+      "artist": "スピッツ",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/02/33/820233c2-db70-976c-3244-1c7fc1ea0e48/26UM1IM35069.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%A1%E3%81%A3%E3%81%A1%E3%82%83%E3%81%AA%E7%84%A1%E6%95%B5/6826973471?i=6826973477&uo=2",
+      "releaseDate": "2026-11-25T04:00:00-07:00",
+      "genre": "ロック",
+      "recommendedAt": "2026-11-29T05:40:48.692Z",
+      "insight": {
+        "歌手簡介": "スピッツ 是這次登上 iTunes 日本單曲榜的藝人，以《ちっちゃな無敵》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《ちっちゃな無敵》於 2026/11/25 發行，屬於 ロック 曲風，是 スピッツ 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6837295978",
       "name": "Closer",
       "artist": "SixTONES",
