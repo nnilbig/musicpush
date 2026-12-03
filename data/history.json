@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "6841269754",
+      "name": "Love is Blind (feat. Jung Kook)",
+      "artist": "CODE KUNST",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754&uo=2",
+      "genre": "K-Pop",
+      "recommendedAt": "2026-12-03T23:48:44.527Z",
+      "insight": {
+        "歌手簡介": "CODE KUNST 是這次登上 iTunes 日本單曲榜的藝人，以《Love is Blind (feat. Jung Kook)》這首 K-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Love is Blind (feat. Jung Kook)》屬於 K-Pop 曲風，是 CODE KUNST 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6839488943",
+      "name": "Orion",
+      "artist": "京本大我",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/2e/4c/782e4cf7-be5f-cfb6-93e1-0762490ecf3b/4547366871562.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/orion/6839488938?i=6839488943&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-03T23:48:44.527Z",
+      "insight": {
+        "歌手簡介": "京本大我 是這次登上 iTunes 日本單曲榜的藝人，以《Orion》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Orion》屬於 J-Pop 曲風，是 京本大我 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6835373066",
+      "name": "総天然色 (Live at SUMMER SONIC 2026)",
+      "artist": "L'Arc-en-Ciel",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/20/aa/4e20aa41-3d65-9b61-caaf-62a540635e6d/4517331102397.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E7%B7%8F%E5%A4%A9%E7%84%B6%E8%89%B2-live-at-summer-sonic-2026/6835372650?i=6835373066&uo=2",
+      "releaseDate": "2026-12-02T04:00:00-07:00",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-03T23:48:44.527Z",
+      "insight": {
+        "歌手簡介": "L'Arc-en-Ciel 是這次登上 iTunes 日本單曲榜的藝人，以《総天然色 (Live at SUMMER SONIC 2026)》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《総天然色 (Live at SUMMER SONIC 2026)》於 2026/12/2 發行，屬於 ロック 曲風，是 L'Arc-en-Ciel 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6834199103",
       "name": "エバーグリーン",
       "artist": "Official髭男dism",
