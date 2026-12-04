@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "id": "6838556084",
+      "name": "告白",
+      "artist": "Ayumu Imazu",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/24/76/22247616-49b5-c49f-8c63-0a1b47250044/26UM1IM46614.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD/6838556083?i=6838556084&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-04T12:58:49.849Z",
+      "insight": {
+        "歌手簡介": "Ayumu Imazu 是這次登上 iTunes 日本單曲榜的藝人，以《告白》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《告白》屬於 J-Pop 曲風，是 Ayumu Imazu 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6808173138",
+      "name": "本と彗星",
+      "artist": "Mrs. GREEN APPLE",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%9C%AC%E3%81%A8%E5%BD%97%E6%98%9F/6808172946?i=6808173138&uo=2",
+      "releaseDate": "2026-09-30T05:00:00-07:00",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-04T12:58:49.849Z",
+      "insight": {
+        "歌手簡介": "Mrs. GREEN APPLE 是這次登上 iTunes 日本單曲榜的藝人，以《本と彗星》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《本と彗星》於 2026/9/30 發行，屬於 ロック 曲風，是 Mrs. GREEN APPLE 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "585972803",
+      "name": "All I Want for Christmas Is You",
+      "artist": "マライア・キャリー",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=2",
+      "releaseDate": "1994-10-28T00:00:00-07:00",
+      "genre": "クリスマス : ポップ",
+      "recommendedAt": "2026-12-04T12:58:49.849Z",
+      "insight": {
+        "歌手簡介": "マライア・キャリー 是這次登上 iTunes 日本單曲榜的藝人，以《All I Want for Christmas Is You》這首 クリスマス : ポップ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《All I Want for Christmas Is You》於 1994/10/28 發行，屬於 クリスマス : ポップ 曲風，是 マライア・キャリー 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6841269754",
       "name": "Love is Blind (feat. Jung Kook)",
       "artist": "CODE KUNST",
