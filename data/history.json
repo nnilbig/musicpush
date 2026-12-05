@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "1756842162",
+      "name": "Shall we travel?",
+      "artist": "HAMAツアーズ",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/62/60/d3626082-5c4d-1eb6-83d0-1bea4fe28ec8/PCTG_00300_A.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/shall-we-travel/1756842159?i=1756842162&uo=2",
+      "releaseDate": "2024-07-31T05:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-05T06:03:48.166Z",
+      "insight": {
+        "歌手簡介": "HAMAツアーズ 是這次登上 iTunes 日本單曲榜的藝人，以《Shall we travel?》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Shall we travel?》於 2024/7/31 發行，屬於 J-Pop 曲風，是 HAMAツアーズ 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6839490114",
+      "name": "星が瞬くこんな夜に -movie ver.-",
+      "artist": "supercell & 深澤秀行",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/2b/7c/c12b7c64-7d84-f850-0876-b388012a0658/4534530167347.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%8C%E7%9E%AC%E3%81%8F%E3%81%93%E3%82%93%E3%81%AA%E5%A4%9C%E3%81%AB-movie-ver/6839489816?i=6839490114&uo=2",
+      "genre": "サウンドトラック",
+      "recommendedAt": "2026-12-05T06:03:48.166Z",
+      "insight": {
+        "歌手簡介": "supercell & 深澤秀行 是這次登上 iTunes 日本單曲榜的藝人，以《星が瞬くこんな夜に -movie ver.-》這首 サウンドトラック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《星が瞬くこんな夜に -movie ver.-》屬於 サウンドトラック 曲風，是 supercell & 深澤秀行 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6838556084",
       "name": "告白",
       "artist": "Ayumu Imazu",
