@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "id": "6837048399",
+      "name": "YOLO -You Only Live Once-",
+      "artist": "Team C",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/18/75/b11875d3-ee5f-95d1-b17f-51ef0e620de4/ANTCD-76980.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/yolo-you-only-live-once/6837048397?i=6837048399&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-07T06:18:13.793Z",
+      "insight": {
+        "歌手簡介": "Team C 是這次登上 iTunes 日本單曲榜的藝人，以《YOLO -You Only Live Once-》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《YOLO -You Only Live Once-》屬於 J-Pop 曲風，是 Team C 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "1756842163",
       "name": "我らHAMAツアーズ",
       "artist": "コンダクターズ [笛吹 也千代(CV:天﨑 滉平), 雁金 朔次郎(CV:古川 慎), 北片 生行(CV:戸谷 菊之介), 岩渕 ダニエル 比呂士(CV:小林親弘)]",
