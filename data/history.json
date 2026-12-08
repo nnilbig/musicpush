@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "6841803080",
+      "name": "Celebrate",
+      "artist": "KO1KEYZ",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/7f/8e/fd7f8e7d-4780-f7dd-b61a-3df5ca5c2121/26UM1IM48132.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/celebrate/6841803078?i=6841803080&uo=2",
+      "releaseDate": "2026-12-05T00:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-08T09:52:13.771Z",
+      "insight": {
+        "歌手簡介": "KO1KEYZ 是這次登上 iTunes 日本單曲榜的藝人，以《Celebrate》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Celebrate》於 2026/12/5 發行，屬於 J-Pop 曲風，是 KO1KEYZ 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6833821262",
+      "name": "Highlights",
+      "artist": "MAN WITH A MISSION",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/72/3b/9c723b07-0505-7af7-3de4-99680f2e4926/4547366869613.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/highlights/6833821259?i=6833821262&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-08T09:52:13.771Z",
+      "insight": {
+        "歌手簡介": "MAN WITH A MISSION 是這次登上 iTunes 日本單曲榜的藝人，以《Highlights》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Highlights》屬於 ロック 曲風，是 MAN WITH A MISSION 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6837048399",
       "name": "YOLO -You Only Live Once-",
       "artist": "Team C",
