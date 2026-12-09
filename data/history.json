@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "6827435119",
+      "name": "だって僕は",
+      "artist": "星街すいせい",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/20/e4/1f20e485-6379-9c9b-085a-8270063b911e/4547366864588.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%A3%E3%81%A6%E5%83%95%E3%81%AF/6827435117?i=6827435119&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-09T09:43:04.826Z",
+      "insight": {
+        "歌手簡介": "星街すいせい 是這次登上 iTunes 日本單曲榜的藝人，以《だって僕は》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《だって僕は》屬於 J-Pop 曲風，是 星街すいせい 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6840959836",
+      "name": "Take The World Back Again",
+      "artist": "ASIAN KUNG-FU GENERATION",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/40/64/9c406418-b94f-658c-9406-f3f8272026ec/4547366872750.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/take-the-world-back-again/6840959835?i=6840959836&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-09T09:43:04.826Z",
+      "insight": {
+        "歌手簡介": "ASIAN KUNG-FU GENERATION 是這次登上 iTunes 日本單曲榜的藝人，以《Take The World Back Again》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Take The World Back Again》屬於 ロック 曲風，是 ASIAN KUNG-FU GENERATION 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6841803080",
       "name": "Celebrate",
       "artist": "KO1KEYZ",
