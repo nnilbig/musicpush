@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "6843991874",
+      "name": "バディーズ",
+      "artist": "SixTONES",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/c5/81/92c58126-b644-169b-785a-d4a2bae4e898/4547366872187.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%90%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BA/6843991873?i=6843991874&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-10T13:01:59.799Z",
+      "insight": {
+        "歌手簡介": "SixTONES 是這次登上 iTunes 日本單曲榜的藝人，以《バディーズ》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《バディーズ》屬於 J-Pop 曲風，是 SixTONES 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "1581367766",
+      "name": "のびしろ",
+      "artist": "Creepy Nuts",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/46/8a/e5468a74-37db-65a2-a8c6-aaf67552fdfd/4547366526615.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%AE%E3%81%B3%E3%81%97%E3%82%8D/1581367758?i=1581367766&uo=2",
+      "releaseDate": "2021-09-01T05:00:00-07:00",
+      "genre": "ヒップホップ／ラップ",
+      "recommendedAt": "2026-12-10T13:01:59.799Z",
+      "insight": {
+        "歌手簡介": "Creepy Nuts 是這次登上 iTunes 日本單曲榜的藝人，以《のびしろ》這首 ヒップホップ／ラップ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《のびしろ》於 2021/9/1 發行，屬於 ヒップホップ／ラップ 曲風，是 Creepy Nuts 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6827435119",
       "name": "だって僕は",
       "artist": "星街すいせい",
