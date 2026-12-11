@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "id": "6839053894",
+      "name": "Dreaming Night (2026 ver.)",
+      "artist": "JO1",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/0b/4b/f90b4be8-ff4d-a245-839b-9b2228107147/4582109079706.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/dreaming-night-2026-ver/6839053893?i=6839053894&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-11T13:44:04.702Z",
+      "insight": {
+        "歌手簡介": "JO1 是這次登上 iTunes 日本單曲榜的藝人，以《Dreaming Night (2026 ver.)》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Dreaming Night (2026 ver.)》屬於 J-Pop 曲風，是 JO1 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6840846745",
+      "name": "あの頃死んでしまわなくてよかった",
+      "artist": "ReoNa",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1a/be/fc1abe2b-90e4-4a15-67fb-a27a80075012/4547366868654.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E9%A0%83%E6%AD%BB%E3%82%93%E3%81%A7%E3%81%97%E3%81%BE%E3%82%8F%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F/6840846744?i=6840846745&uo=2",
+      "releaseDate": "2026-12-10T04:00:00-07:00",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-11T13:44:04.702Z",
+      "insight": {
+        "歌手簡介": "ReoNa 是這次登上 iTunes 日本單曲榜的藝人，以《あの頃死んでしまわなくてよかった》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《あの頃死んでしまわなくてよかった》於 2026/12/10 發行，屬於 アニメ 曲風，是 ReoNa 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "913803072",
+      "name": "Love Options",
+      "artist": "BESTie",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/love-options/913802950?i=913803072&uo=2",
+      "releaseDate": "2013-10-17T00:00:00-07:00",
+      "genre": "K-Pop",
+      "recommendedAt": "2026-12-11T13:44:04.702Z",
+      "insight": {
+        "歌手簡介": "BESTie 是這次登上 iTunes 日本單曲榜的藝人，以《Love Options》這首 K-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Love Options》於 2013/10/17 發行，屬於 K-Pop 曲風，是 BESTie 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6843991874",
       "name": "バディーズ",
       "artist": "SixTONES",
