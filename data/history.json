@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "6840851287",
+      "name": "時が止まった日",
+      "artist": "SEKAI NO OWARI & 幾田りら",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/76/5b/50765b1a-2589-dc10-b6cb-c6076698a18f/26UM1IM48551.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%99%82%E3%81%8C%E6%AD%A2%E3%81%BE%E3%81%A3%E3%81%9F%E6%97%A5/6840851286?i=6840851287&uo=2",
+      "releaseDate": "2026-12-09T04:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-12T13:43:04.334Z",
+      "insight": {
+        "歌手簡介": "SEKAI NO OWARI & 幾田りら 是這次登上 iTunes 日本單曲榜的藝人，以《時が止まった日》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《時が止まった日》於 2026/12/9 發行，屬於 J-Pop 曲風，是 SEKAI NO OWARI & 幾田りら 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "1795905600",
+      "name": "怪獣",
+      "artist": "サカナクション",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/35/c7/4435c703-3647-654b-16a7-ab74885f71da/VEATP-43484.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3/1795905599?i=1795905600&uo=2",
+      "releaseDate": "2025-02-20T04:00:00-07:00",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-12T13:43:04.334Z",
+      "insight": {
+        "歌手簡介": "サカナクション 是這次登上 iTunes 日本單曲榜的藝人，以《怪獣》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《怪獣》於 2025/2/20 發行，屬於 ロック 曲風，是 サカナクション 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6839053894",
       "name": "Dreaming Night (2026 ver.)",
       "artist": "JO1",
