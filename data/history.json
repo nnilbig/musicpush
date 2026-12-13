@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "6841922744",
+      "name": "The New World",
+      "artist": "幾田りら",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/fe/fa/9ffefa1b-0f7b-98db-f820-d887f0cc8d8a/711641443964.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/the-new-world/6841922323?i=6841922744&uo=2",
+      "releaseDate": "2026-12-10T04:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-13T11:43:56.400Z",
+      "insight": {
+        "歌手簡介": "幾田りら 是這次登上 iTunes 日本單曲榜的藝人，以《The New World》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《The New World》於 2026/12/10 發行，屬於 J-Pop 曲風，是 幾田りら 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6846347502",
+      "name": "Rebellion III",
+      "artist": "NAOKI & アークシステムワークス",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/a0/85/72a08529-0dcf-82b0-dc98-f27b2c57766e/4550797566440_cover.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/rebellion-iii/6846347405?i=6846347502&uo=2",
+      "releaseDate": "2026-12-12T00:00:00-07:00",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-13T11:43:56.400Z",
+      "insight": {
+        "歌手簡介": "NAOKI & アークシステムワークス 是這次登上 iTunes 日本單曲榜的藝人，以《Rebellion III》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Rebellion III》於 2026/12/12 發行，屬於 アニメ 曲風，是 NAOKI & アークシステムワークス 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6840851287",
       "name": "時が止まった日",
       "artist": "SEKAI NO OWARI & 幾田りら",
