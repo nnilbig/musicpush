@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "6841451237",
+      "name": "スノードーム",
+      "artist": "UVERworld",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/8a/09/178a092d-cd20-4861-f4ac-24db538d56a9/4547366871722.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%89%E3%83%BC%E3%83%A0/6841451236?i=6841451237&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-16T11:00:28.176Z",
+      "insight": {
+        "歌手簡介": "UVERworld 是這次登上 iTunes 日本單曲榜的藝人，以《スノードーム》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《スノードーム》屬於 ロック 曲風，是 UVERworld 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6841733046",
+      "name": "Homie Daisuki",
+      "artist": "KEIGO",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/2e/fc/dc2efc0c-a674-02f8-81f8-ae819db70e09/4582109079805.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/homie-daisuki/6841733045?i=6841733046&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-16T11:00:28.176Z",
+      "insight": {
+        "歌手簡介": "KEIGO 是這次登上 iTunes 日本單曲榜的藝人，以《Homie Daisuki》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Homie Daisuki》屬於 J-Pop 曲風，是 KEIGO 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6839506580",
       "name": "Afterglow",
       "artist": "Ryosuke Yamada & JEONGHAN",
