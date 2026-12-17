@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "6841847160",
+      "name": "オレンジジュース",
+      "artist": "あいみょん",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/2a/60/5e2a604c-b6ad-0b5c-cf53-8527859d257a/1200220554478.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9/6841847154?i=6841847160&uo=2",
+      "releaseDate": "2026-12-16T00:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-17T04:42:13.731Z",
+      "insight": {
+        "歌手簡介": "あいみょん 是這次登上 iTunes 日本單曲榜的藝人，以《オレンジジュース》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《オレンジジュース》於 2026/12/16 發行，屬於 J-Pop 曲風，是 あいみょん 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6842385164",
+      "name": "Dispel",
+      "artist": "羊文学",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/b4/a6/e9b4a60a-3bf7-0582-3cca-a2a559fda475/4547366870671.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/dispel/6842385162?i=6842385164&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-17T04:42:13.731Z",
+      "insight": {
+        "歌手簡介": "羊文学 是這次登上 iTunes 日本單曲榜的藝人，以《Dispel》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Dispel》屬於 ロック 曲風，是 羊文学 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6845311087",
+      "name": "Makes no sense",
+      "artist": "ONE PACT",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/17/13/4b17131f-329d-667b-dd5e-40a397685ed7/1200220622696.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/makes-no-sense/6845311082?i=6845311087&uo=2",
+      "genre": "R&B／ソウル",
+      "recommendedAt": "2026-12-17T04:42:13.731Z",
+      "insight": {
+        "歌手簡介": "ONE PACT 是這次登上 iTunes 日本單曲榜的藝人，以《Makes no sense》這首 R&B／ソウル 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Makes no sense》屬於 R&B／ソウル 曲風，是 ONE PACT 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6841451237",
       "name": "スノードーム",
       "artist": "UVERworld",
