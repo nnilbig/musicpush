@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "6844227475",
+      "name": "STRANGER THAN HEAVEN",
+      "artist": "スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/7e/39/f27e39b6-01b1-1c84-03ab-42e8a54efb7f/075679541529.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/stranger-than-heaven/6844227281?i=6844227475&uo=2",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-18T03:58:00.114Z",
+      "insight": {
+        "歌手簡介": "スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado 是這次登上 iTunes 日本單曲榜的藝人，以《STRANGER THAN HEAVEN》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《STRANGER THAN HEAVEN》屬於 アニメ 曲風，是 スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6839439518",
+      "name": "押忍 – Os –",
+      "artist": "聖飢魔Ⅱ",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/52/d3/0e52d33c-eb04-226a-954c-2bb04e0b365c/4547366870633.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E6%8A%BC%E5%BF%8D-os/6839439147?i=6839439518&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-18T03:58:00.114Z",
+      "insight": {
+        "歌手簡介": "聖飢魔Ⅱ 是這次登上 iTunes 日本單曲榜的藝人，以《押忍 – Os –》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《押忍 – Os –》屬於 ロック 曲風，是 聖飢魔Ⅱ 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "200763298",
+      "name": "メリクリ",
+      "artist": "BoA",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/33/82/7e/mzi.eieomfjp.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%AA%E3%82%AF%E3%83%AA/200763233?i=200763298&uo=2",
+      "releaseDate": "2004-12-01T04:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-18T03:58:00.114Z",
+      "insight": {
+        "歌手簡介": "BoA 是這次登上 iTunes 日本單曲榜的藝人，以《メリクリ》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《メリクリ》於 2004/12/1 發行，屬於 J-Pop 曲風，是 BoA 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6841847160",
       "name": "オレンジジュース",
       "artist": "あいみょん",
