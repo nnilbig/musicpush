@@ -1,6 +1,47 @@
 {
   "entries": [
     {
+      "id": "1300670407",
+      "name": "クリスマス・イブ",
+      "artist": "山下達郎",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/e6/bd/b9e6bd41-c0ab-7647-f4ca-816e26aa3012/825646350612.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E3%82%A4%E3%83%96/1300669892?i=1300670407&uo=2",
+      "releaseDate": "2013-11-20T04:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-19T03:54:11.227Z",
+      "insight": {
+        "歌手簡介": "山下達郎 是這次登上 iTunes 日本單曲榜的藝人，以《クリスマス・イブ》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《クリスマス・イブ》於 2013/11/20 發行，屬於 J-Pop 曲風，是 山下達郎 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6840581770",
+      "name": "Snow Veil",
+      "artist": "小玉ひかり",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/6b/d7/c86bd735-87e0-772e-ed84-006aabebda48/4534530167361.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/snow-veil/6840581769?i=6840581770&uo=2",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-19T03:54:11.227Z",
+      "insight": {
+        "歌手簡介": "小玉ひかり 是這次登上 iTunes 日本單曲榜的藝人，以《Snow Veil》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Snow Veil》屬於 アニメ 曲風，是 小玉ひかり 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "387672857",
+      "name": "みずいろの雨",
+      "artist": "八神純子",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/78/1e/mzi.tjjvnwvj.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%81%BF%E3%81%9A%E3%81%84%E3%82%8D%E3%81%AE%E9%9B%A8/387672846?i=387672857&uo=2",
+      "releaseDate": "1978-09-05T05:00:00-07:00",
+      "genre": "歌謡曲",
+      "recommendedAt": "2026-12-19T03:54:11.227Z",
+      "insight": {
+        "歌手簡介": "八神純子 是這次登上 iTunes 日本單曲榜的藝人，以《みずいろの雨》這首 歌謡曲 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《みずいろの雨》於 1978/9/5 發行，屬於 歌謡曲 曲風，是 八神純子 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6844227475",
       "name": "STRANGER THAN HEAVEN",
       "artist": "スヌープ・ドッグ, トリー・ケリー, 藤原聡 & Ado",
