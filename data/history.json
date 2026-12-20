@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "6835879118",
+      "name": "キミ恋Cue世主♡",
+      "artist": "I'm a Cutie Finder",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/51/6f/b1516f88-11e2-851f-a66f-8ed0bcb4ae9e/4540774752126.png/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E6%81%8Bcue%E4%B8%96%E4%B8%BB/6835879117?i=6835879118&uo=2",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-20T03:42:09.432Z",
+      "insight": {
+        "歌手簡介": "I'm a Cutie Finder 是這次登上 iTunes 日本單曲榜的藝人，以《キミ恋Cue世主♡》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《キミ恋Cue世主♡》屬於 アニメ 曲風，是 I'm a Cutie Finder 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "1844327943",
+      "name": "ファンファーレ",
+      "artist": "玉置浩二",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/28/cb/b528cbcb-6619-7fef-1985-6d95d085c479/4547366780321.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%83%B3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AC/1844327941?i=1844327943&uo=2",
+      "releaseDate": "2025-10-13T05:00:00-07:00",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-20T03:42:09.432Z",
+      "insight": {
+        "歌手簡介": "玉置浩二 是這次登上 iTunes 日本單曲榜的藝人，以《ファンファーレ》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《ファンファーレ》於 2025/10/13 發行，屬於 J-Pop 曲風，是 玉置浩二 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "1300670407",
       "name": "クリスマス・イブ",
       "artist": "山下達郎",
