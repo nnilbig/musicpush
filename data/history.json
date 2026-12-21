@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "6842926943",
+      "name": "A.T.W",
+      "artist": "Number_i",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/b4/3c/26b43cfe-8ee3-8c9f-3949-d600ff4c1f78/1200220588107.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/a-t-w/6842926845?i=6842926943&uo=2",
+      "genre": "ヒップホップ／ラップ",
+      "recommendedAt": "2026-12-21T03:59:38.115Z",
+      "insight": {
+        "歌手簡介": "Number_i 是這次登上 iTunes 日本單曲榜的藝人，以《A.T.W》這首 ヒップホップ／ラップ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《A.T.W》屬於 ヒップホップ／ラップ 曲風，是 Number_i 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6836256484",
+      "name": "完全上昇DAYS",
+      "artist": "Sonic Heart (and Signal)",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/e1/95/91e195b4-24ba-b1b5-b4d6-a1d47e4290e0/4540774752089.png/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/%E5%AE%8C%E5%85%A8%E4%B8%8A%E6%98%87days/6836256483?i=6836256484&uo=2",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-21T03:59:38.115Z",
+      "insight": {
+        "歌手簡介": "Sonic Heart (and Signal) 是這次登上 iTunes 日本單曲榜的藝人，以《完全上昇DAYS》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《完全上昇DAYS》屬於 アニメ 曲風，是 Sonic Heart (and Signal) 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6848002793",
+      "name": "What's up with you",
+      "artist": "n.SSign",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/24/53/13245318-53af-5c4f-dc74-9e09fb19799e/888272195316.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/whats-up-with-you/6848002792?i=6848002793&uo=2",
+      "releaseDate": "2026-12-19T04:00:00-07:00",
+      "genre": "K-Pop",
+      "recommendedAt": "2026-12-21T03:59:38.115Z",
+      "insight": {
+        "歌手簡介": "n.SSign 是這次登上 iTunes 日本單曲榜的藝人，以《What's up with you》這首 K-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《What's up with you》於 2026/12/19 發行，屬於 K-Pop 曲風，是 n.SSign 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6835879118",
       "name": "キミ恋Cue世主♡",
       "artist": "I'm a Cutie Finder",
