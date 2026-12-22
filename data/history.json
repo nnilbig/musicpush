@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "6835878974",
+      "name": "24:00 Lazy Blue",
+      "artist": "No 1 feel alone",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/93/f0/fc93f062-d0d4-2430-9539-5b7adc30cd65/4540774752096.png/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/24-00-lazy-blue/6835878973?i=6835878974&uo=2",
+      "releaseDate": "2026-12-20T04:00:00-07:00",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-22T05:37:03.902Z",
+      "insight": {
+        "歌手簡介": "No 1 feel alone 是這次登上 iTunes 日本單曲榜的藝人，以《24:00 Lazy Blue》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《24:00 Lazy Blue》於 2026/12/20 發行，屬於 アニメ 曲風，是 No 1 feel alone 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6848909532",
+      "name": "DANG",
+      "artist": "Hyunjin",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/d5/05/fbd50540-6be4-4bd5-88d7-16c100f1aac1/8809928959689.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/dang/6848909530?i=6848909532&uo=2",
+      "releaseDate": "2026-12-21T04:00:00-07:00",
+      "genre": "K-Pop",
+      "recommendedAt": "2026-12-22T05:37:03.902Z",
+      "insight": {
+        "歌手簡介": "Hyunjin 是這次登上 iTunes 日本單曲榜的藝人，以《DANG》這首 K-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《DANG》於 2026/12/21 發行，屬於 K-Pop 曲風，是 Hyunjin 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6842926948",
+      "name": "BUGS LIFE",
+      "artist": "Number_i",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/b4/3c/26b43cfe-8ee3-8c9f-3949-d600ff4c1f78/1200220588107.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/bugs-life/6842926845?i=6842926948&uo=2",
+      "releaseDate": "2026-07-13T05:00:00-07:00",
+      "genre": "ヒップホップ／ラップ",
+      "recommendedAt": "2026-12-22T05:37:03.902Z",
+      "insight": {
+        "歌手簡介": "Number_i 是這次登上 iTunes 日本單曲榜的藝人，以《BUGS LIFE》這首 ヒップホップ／ラップ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《BUGS LIFE》於 2026/7/13 發行，屬於 ヒップホップ／ラップ 曲風，是 Number_i 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6842926943",
       "name": "A.T.W",
       "artist": "Number_i",
