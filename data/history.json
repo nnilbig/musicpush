@@ -1,6 +1,46 @@
 {
   "entries": [
     {
+      "id": "6843847751",
+      "name": "METRO",
+      "artist": "ROIROM",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/c6/22/c8c622bd-293e-342a-3804-44bdbc9bb5a6/VEATP-46194.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/metro/6843847748?i=6843847751&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-23T04:50:25.853Z",
+      "insight": {
+        "歌手簡介": "ROIROM 是這次登上 iTunes 日本單曲榜的藝人，以《METRO》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《METRO》屬於 J-Pop 曲風，是 ROIROM 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6842959746",
+      "name": "P.S. RED I",
+      "artist": "稲葉浩志",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/37/6e/16376e4f-8894-7aac-3804-c00932a87ef6/Tribute_to_Khaos_JK.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/p-s-red-i/6842959500?i=6842959746&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-23T04:50:25.853Z",
+      "insight": {
+        "歌手簡介": "稲葉浩志 是這次登上 iTunes 日本單曲榜的藝人，以《P.S. RED I》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《P.S. RED I》屬於 ロック 曲風，是 稲葉浩志 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6835879137",
+      "name": "Broken Halo",
+      "artist": "Σ Desire",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/37/a9/ff37a94a-3486-bbc2-2b60-1804e0a6098c/4540774752119.png/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/broken-halo/6835879136?i=6835879137&uo=2",
+      "releaseDate": "2026-12-20T04:00:00-07:00",
+      "genre": "アニメ",
+      "recommendedAt": "2026-12-23T04:50:25.853Z",
+      "insight": {
+        "歌手簡介": "Σ Desire 是這次登上 iTunes 日本單曲榜的藝人，以《Broken Halo》這首 アニメ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Broken Halo》於 2026/12/20 發行，屬於 アニメ 曲風，是 Σ Desire 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6835878974",
       "name": "24:00 Lazy Blue",
       "artist": "No 1 feel alone",
