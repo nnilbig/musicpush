@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "id": "6850078180",
+      "name": "hurry back again",
+      "artist": "ちゃんみな, HANA, ふみの & TAKARA",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/3e/68/4c3e68d9-0260-e728-4f5a-93e1c1fa426d/4547366877236.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/hurry-back-again/6850078178?i=6850078180&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-24T04:55:26.671Z",
+      "insight": {
+        "歌手簡介": "ちゃんみな, HANA, ふみの & TAKARA 是這次登上 iTunes 日本單曲榜的藝人，以《hurry back again》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《hurry back again》屬於 J-Pop 曲風，是 ちゃんみな, HANA, ふみの & TAKARA 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6837819816",
+      "name": "KIZUNA",
+      "artist": "CHIMIRO",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/d0/5d/65d05d3c-4e0b-25da-a4b8-cb56e43c68e6/4550796899587_cover.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/kizuna/6837819815?i=6837819816&uo=2",
+      "genre": "K-Pop",
+      "recommendedAt": "2026-12-24T04:55:26.671Z",
+      "insight": {
+        "歌手簡介": "CHIMIRO 是這次登上 iTunes 日本單曲榜的藝人，以《KIZUNA》這首 K-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《KIZUNA》屬於 K-Pop 曲風，是 CHIMIRO 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6845415629",
+      "name": "unravel",
+      "artist": "ヨルシカ",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/unravel/6845415625?i=6845415629&uo=2",
+      "genre": "オルタナティブ",
+      "recommendedAt": "2026-12-24T04:55:26.671Z",
+      "insight": {
+        "歌手簡介": "ヨルシカ 是這次登上 iTunes 日本單曲榜的藝人，以《unravel》這首 オルタナティブ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《unravel》屬於 オルタナティブ 曲風，是 ヨルシカ 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6843847751",
       "name": "METRO",
       "artist": "ROIROM",
