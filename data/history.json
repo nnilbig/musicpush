@@ -1,6 +1,45 @@
 {
   "entries": [
     {
+      "id": "6850032367",
+      "name": "4Eva song",
+      "artist": "RADWIMPS",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/33/70/8d3370ee-fb25-301d-dbb2-0ca9aad02f94/26UM1IM48128.rgb.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/4eva-song/6850032365?i=6850032367&uo=2",
+      "genre": "ロック",
+      "recommendedAt": "2026-12-26T04:38:54.948Z",
+      "insight": {
+        "歌手簡介": "RADWIMPS 是這次登上 iTunes 日本單曲榜的藝人，以《4Eva song》這首 ロック 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《4Eva song》屬於 ロック 曲風，是 RADWIMPS 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6850055332",
+      "name": "Merry Go Home",
+      "artist": "hololive 0th Generation",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/e7/6e/c5e76ec7-bf29-8652-88fe-963375cab460/4580883448022_art.png/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/merry-go-home/6850055330?i=6850055332&uo=2",
+      "genre": "J-Pop",
+      "recommendedAt": "2026-12-26T04:38:54.948Z",
+      "insight": {
+        "歌手簡介": "hololive 0th Generation 是這次登上 iTunes 日本單曲榜的藝人，以《Merry Go Home》這首 J-Pop 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《Merry Go Home》屬於 J-Pop 曲風，是 hololive 0th Generation 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
+      "id": "6850534565",
+      "name": "The Harbor's Future",
+      "artist": "OZROSAURUS",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/1d/c9/bc1dc9e3-61f5-58c5-4d96-fbf20b7c82f2/4500000096837.jpg/170x170bb.png",
+      "trackViewUrl": "https://music.apple.com/jp/album/the-harbors-future/6850534563?i=6850534565&uo=2",
+      "genre": "ヒップホップ／ラップ",
+      "recommendedAt": "2026-12-26T04:38:54.948Z",
+      "insight": {
+        "歌手簡介": "OZROSAURUS 是這次登上 iTunes 日本單曲榜的藝人，以《The Harbor's Future》這首 ヒップホップ／ラップ 作品獲得不少關注，展現出其在樂壇的人氣與影響力。",
+        "創作理念": "《The Harbor's Future》屬於 ヒップホップ／ラップ 曲風，是 OZROSAURUS 近期受到聽眾喜愛的代表作之一。"
+      }
+    },
+    {
       "id": "6842360325",
       "name": "MECHA KUCHA",
       "artist": "超特急 & DISH//",
